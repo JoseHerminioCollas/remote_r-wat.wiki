@@ -4,3 +4,10 @@ General Mining Law:
 verify the lawful origin of the mineral
 
 Products in remote places that are not likely to be tokenized
+
+Supply chain is distinct. The source of the product has distinct characteristics.
+
+Examples of products:
+Food: fish herbs, grains, meets
+Minerals: verify legality, NO mining rights?
+Clothes, art
