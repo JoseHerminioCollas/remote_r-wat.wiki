@@ -18,4 +18,9 @@ User Journey for the miner.
 You have a claim for a remote area.
 When the mineral is found it can be minted in the field
 
-sustainability angle????
+Objective:
+establish system.
+put products on supply chain that would not be otherwise.
+ensure journey from remote origin to buyer.
+Understand the ecosystem of products available in the Andean region
+sustainability ????
