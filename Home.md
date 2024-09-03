@@ -24,3 +24,6 @@ put products on supply chain that would not be otherwise.
 ensure journey from remote origin to buyer.
 Understand the ecosystem of products available in the Andean region
 sustainability ????
+
+get the product in the remote location into a verifiable supply chain.
+
