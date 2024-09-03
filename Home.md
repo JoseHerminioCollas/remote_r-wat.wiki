@@ -11,3 +11,5 @@ Examples of products:
 Food: fish herbs, grains, meets
 Minerals: verify legality, NO mining rights?
 Clothes, art
+
+Amazon track and trace, work with, provide distinct product characterized by the remoteness of its source.
