@@ -31,6 +31,7 @@ Track provenance ( the place of origin or earliest know history of something
 
 combine with IOT, temperature sensors, is the food producing gas, rotting? Is the fish frozen?
 
+https://dinari.com/blog/future-finance-tokenized-real-world-assets
 
 
 
