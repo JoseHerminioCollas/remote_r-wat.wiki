@@ -17,3 +17,5 @@ Amazon track and trace, work with, provide distinct product characterized by the
 User Journey for the miner.
 You have a claim for a remote area.
 When the mineral is found it can be minted in the field
+
+sustainability angle????
