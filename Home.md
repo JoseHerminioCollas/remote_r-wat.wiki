@@ -1,4 +1,5 @@
-9.3
+Access to products that would not be verify the location and the state in the remote location.
+Access to the product.
 
 General Mining Law:
 verify the lawful origin of the mineral
