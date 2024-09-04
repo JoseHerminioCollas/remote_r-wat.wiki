@@ -33,6 +33,19 @@ combine with IOT, temperature sensors, is the food producing gas, rotting? Is th
 
 https://dinari.com/blog/future-finance-tokenized-real-world-assets
 
+expenses:
+
+plane tickets
+travel expenses
+living expenses
+equipment : 
+mobile devices for minting in field, 
+base station laptop, internet connection service
+power system for remote regions, 
+batteries, 
+solar recharge, 
+carry cases
+funds to purchase items to be minted
 
 
 
