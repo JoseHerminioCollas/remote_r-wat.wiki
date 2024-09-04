@@ -47,5 +47,7 @@ solar recharge,
 carry cases
 funds to purchase items to be minted
 
+TODO: Understand import export laws
+
 
 
