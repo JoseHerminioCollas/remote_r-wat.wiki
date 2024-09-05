@@ -1,3 +1,4 @@
+token standard to be followed, such as ERC20 or ERC721
 Access to products that would not be verify the location and the state in the remote location.
 Access to the product.
 
