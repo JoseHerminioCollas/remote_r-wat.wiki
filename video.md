@@ -2,13 +2,22 @@ Text:
 
 Valuable objects can be found in remote locations
 
-Peru requires verification of legal source
+Minerals in their natural form can have distinct value.
 
-Artisanal mining can be done with verification.
+How can the discovery of the mineral be documented?
+
+Peru requires verification of a legal source of all mined minerals
 
 How is the verification done in a remote location?
 
-What is the best way to provide verification of the materials?
+Will it require specialized equipment?
+
+Will it require specialized software?
+
+The project Remote Real-World Asset Token explore these solutions.
+
+Remote Real-World Asset Token project will tokenize objects that would otherwise not be tokenized because of their remote location.
+
 
 Mineral
 
