@@ -6,7 +6,11 @@ Many types of foods are harvested in remote locations.
 
 Minerals in their natural form can have distinct value.
 
+Foods harvested in remote location can have distinct values.
+
 How can the discovery of the mineral be documented?
+
+How can the provenance of the remote foods be verified?
 
 Peru requires verification of a legal source of all mined minerals
 
