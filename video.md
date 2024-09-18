@@ -1,9 +1,13 @@
 Text:
 
 Valuable objects can be found in remote locations
+
 Peru requires verification of legal source
+
 Artisanal mining can be done with verification.
+
 How is the verification done in a remote location?
+
 What is the best way to provide verification of the materials?
 
 Mineral
