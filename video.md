@@ -1,6 +1,7 @@
 Text:
 
-Valuable objects can be found in remote locations
+Valuable objects can be found in remote locations.
+
 Many types of foods are harvested in remote locations.
 
 Minerals in their natural form can have distinct value.
