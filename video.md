@@ -1,12 +1,16 @@
 Text:
 
-Valuable objects can be found in remote locations.
+Introducing, The Remote Real-World Asset Project
 
-Many types of foods are harvested in remote locations.
+because...
 
-Minerals in their natural form can have distinct value.
+Valuable objects can be found in remote locations
 
-Foods harvested in remote location can have distinct values.
+Many types of foods are harvested in remote locations
+
+Minerals in their natural form can have distinct value
+
+Foods harvested in remote location can have distinct values
 
 How can the discovery of the mineral be documented?
 
@@ -20,9 +24,9 @@ Will it require specialized equipment?
 
 Will it require specialized software?
 
-The project Remote Real-World Asset Token explore these solutions.
+The project Remote Real-World Asset Token explore these solutions
 
-Remote Real-World Asset Token project will tokenize objects that would otherwise not be tokenized because of their remote location.
+Remote Real-World Asset Token project will tokenize objects that would otherwise not be tokenized because of their remote location
 
 
 Mineral
