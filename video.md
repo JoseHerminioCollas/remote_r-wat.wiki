@@ -14,9 +14,9 @@ Foods harvested in remote location can have distinct values
 
 How can the discovery of the mineral be documented?
 
-How can the provenance of the remote foods be verified?
-
 Peru requires verification of a legal source of all mined minerals
+
+How can the provenance of the remote foods be verified?
 
 How is the verification done in a remote location?
 
@@ -24,7 +24,7 @@ Will it require specialized equipment?
 
 Will it require specialized software?
 
-The project Remote Real-World Asset Token explore these solutions
+The project Remote Real-World Asset Token explores these solutions
 
 Remote Real-World Asset Token project will tokenize objects that would otherwise not be tokenized because of their remote location
 
