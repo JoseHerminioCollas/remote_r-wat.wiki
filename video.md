@@ -8,13 +8,13 @@ Valuable objects can be found in remote locations
 
 Many types of foods are harvested in remote locations
 
-Minerals in their natural form can have distinct value
+Objects from remote locations can have distinct qualities
 
-Foods harvested in remote locations can have distinct values
-
-How can the discovery of the mineral be documented?
+Sourcing remote objects has distinct challenges
 
 Peru requires verification of a legal source of all mined minerals
+
+How can the discovery of the mineral be documented?
 
 How can the provenance of the remote foods be verified?
 
@@ -27,6 +27,10 @@ Will it require specialized software?
 The project Remote Real-World Asset Token explores these solutions
 
 Remote Real-World Asset Token project will tokenize objects that would otherwise not be tokenized because of their remote location
+
+Minerals in their natural form can have distinct value
+
+Foods harvested in remote locations can have distinct values
 
 
 Mineral
